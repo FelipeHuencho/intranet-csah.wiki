@@ -1,4 +1,3 @@
-# 📘 Documentación APT
 
 ##  Inicio
 - [[Home]]
