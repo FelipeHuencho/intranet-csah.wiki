@@ -125,7 +125,7 @@ La arquitectura aplica las siguientes prácticas:
 5. Se actualiza la interfaz del usuario.  
 
 
-## 📁 Estructura del Proyecto (Simplificada)
+##  Estructura del Proyecto (Simplificada)
 
 ```
 project/
