@@ -1,5 +1,3 @@
-#  Visión General del Proyecto
-
 El **Proyecto APT** nace como una solución integral para modernizar y optimizar la gestión académica del **Colegio San Agustín de Hipona**, respondiendo a la necesidad de centralizar datos, reducir errores humanos y mejorar la trazabilidad de la información interna.
 
 Actualmente, gran parte de los procesos administrativos —como registro de alumnos, matrículas, notas, asistencia, pagos y asignaciones de cursos— se manejan en planillas independientes o de forma manual. Esto genera múltiples problemas:
