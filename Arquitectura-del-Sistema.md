@@ -89,13 +89,10 @@ Esquema general:
 
 El proyecto podría incluir o ya utiliza los siguientes servicios:
 
-### **AWS RDS**
-Base de datos principal del proyecto.
-
 ### **AWS S3** *(opcional/futuro)*
 Para almacenar documentos, fotos o respaldos externos.
 
-### **AWS EC2 / Elastic Beanstalk** *(futuro)*
+### **AWS LIGHTSAIL
 Para el despliegue en producción del backend.
 
 ### **AWS IAM**
